@@ -1,0 +1,16 @@
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.py[co]
+*.pyd
+*.pyo
+
+# Ignore output
+output/
+
+# Project specific
+eval_results*
+error_analysis*
+data
